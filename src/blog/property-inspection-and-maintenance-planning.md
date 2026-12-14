@@ -4,9 +4,9 @@ description: Plan inspections, log repair requests and keep maintenance work vis
 date: 2026-08-08
 category: PROPERTY CARE
 readingTime: 4 MIN READ
-image: /images/property-maintenance-editorial.png
+image: /images/property-maintenance-editorial.webp
 imageAlt: A property manager inspecting a kitchen sink and noting maintenance work on a tablet.
-socialImage: /images/property-maintenance-editorial.png
+socialImage: /images/property-maintenance-editorial.webp
 ogType: article
 tags: [post]
 layout: article.njk

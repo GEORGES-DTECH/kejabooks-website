@@ -4,9 +4,9 @@ description: Keep tenant conversations timely and useful with clear contacts, te
 date: 2026-09-15
 category: TENANT EXPERIENCE
 readingTime: 3 MIN READ
-image: /images/tenant-communication-editorial.png
+image: /images/tenant-communication-editorial.webp
 imageAlt: A property manager and tenant reviewing information together in an apartment lobby.
-socialImage: /images/tenant-communication-editorial.png
+socialImage: /images/tenant-communication-editorial.webp
 ogType: article
 tags: [post]
 layout: article.njk

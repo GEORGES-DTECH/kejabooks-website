@@ -4,9 +4,9 @@ description: A practical guide to tracking rent due, payments received and arrea
 date: 2026-10-20
 category: RENT & RECORDS
 readingTime: 4 MIN READ
-image: /images/rent-tracking-editorial.png
+image: /images/rent-tracking-editorial.webp
 imageAlt: A rental consultant reviewing rent records at a desk overlooking an apartment property.
-socialImage: /images/rent-tracking-editorial.png
+socialImage: /images/rent-tracking-editorial.webp
 ogType: article
 tags: [post]
 layout: article.njk
