@@ -1,0 +1,50 @@
+# Reusable design brief: Kejabooks visual language for the loan management website
+
+Update the loan management website in this repository using the design language below. Adapt the copy, examples, page content and imagery to loan management, SACCOs, microfinance institutions and lending businesses in Kenya. Keep the current product facts, integrations, pricing, routes and working features unless I ask you to change them. Do not invent capabilities, customer numbers, testimonials, compliance claims or prices.
+
+## Brand and visual direction
+
+- Create a clear, confident, contemporary financial software brand: approachable, dependable and easy to understand.
+- Use a Bootstrap-friendly cobalt blue palette led by `#2f66c7`. Use deeper blue/navy for contrast, pale blue-grey page backgrounds, white surfaces and restrained blue tints. Do not use green as the primary brand color.
+- Use DM Sans throughout. Use weight, scale and italic styling for emphasis instead of a contrasting serif font. Headings should feel strong and modern, with concise line lengths and comfortable spacing.
+- Keep the interface light, calm and readable. Use subtle background gradients or blue-tinted sections where they support hierarchy. Avoid heavy decoration, oversized shadows, noisy patterns and cramped layouts.
+- Use the supplied Kejabooks logo where appropriate. Preserve its proportions and provide meaningful alternative text when it conveys content.
+
+## Bootstrap and stylesheet requirements
+
+- Continue using the project's Bootstrap setup and existing grid/utilities where practical.
+- Put Bootstrap Sass variable customizations first in `styles.scss`, import Bootstrap Sass after those variables, then put the site's custom component styles below the Bootstrap customization.
+- Use `#2f66c7` for Bootstrap's primary color and coordinate secondary, body, border, surface, link, button, form and heading colors with the same blue family.
+- Keep the custom Sass focused on styles the site actually uses. Do not duplicate the entire Bootstrap framework in custom rules or retain unused styles copied from other applications.
+- Keep the browser-ready stylesheet used by the site in sync with the custom styles in `styles.scss`. The Sass source may be compiled or minified in a separate build context.
+- Make the layout responsive across desktop, tablet and mobile. Ensure navigation, pricing cards, forms, tables, dashboards and calls to action remain usable on small screens.
+
+## Navigation, text and cards
+
+- Make navigation easy to scan with semibold DM Sans text, roughly 20–24px on desktop and a clear collapsible menu on mobile.
+- Keep body copy and card text comfortably readable: normally at least 16px, with clear line height and enough contrast.
+- Use a light, visible border on cards and panels. Use modest corner rounding, restrained shadows and consistent spacing. Cards should feel organized and practical for finance teams.
+- Give buttons clear labels and strong contrast. Use the blue primary button for the main action and an outlined or text link for secondary actions.
+- Keep forms, tables, badges, accordions, sidebars and dashboard controls visually consistent with the same tokens.
+
+## Page composition and imagery
+
+- Center hero copy and give each page one clear headline, a concise supporting paragraph and a useful next action. A split hero may pair centered copy with a dashboard or product image.
+- Keep pricing, insights/blog and article hero copy centered. Use clear headings and supporting summaries for articles.
+- Use relevant product screenshots from the repository for dashboard and feature sections. Use supplied mockups when available; do not replace actual interface screenshots with invented product UI.
+- Use detailed, relevant editorial imagery for articles when appropriate. Images should match the subject (for example, repayment tracking, loan officers, SACCO operations or financial reporting), feel credible in a Kenyan context, and contain no fake legible interface text, logos or watermarks.
+- Include descriptive alt text, sensible image dimensions/aspect ratios, and lazy-load below-the-fold images. Prioritize the primary hero image.
+
+## Content and search visibility
+
+- Write useful, specific copy for SACCOs, microfinance institutions, digital lenders and lending businesses in Kenya. Explain concrete workflows such as borrower records, loan applications, disbursements, repayment tracking, M-Pesa reconciliation, member management and financial reporting only where the product actually supports them.
+- Give each page a unique, accurate title and meta description. Use one descriptive H1 per page, logical heading levels, useful internal links and descriptive link text.
+- Preserve or improve canonical URLs, indexable page content, Open Graph metadata, `robots.txt` and the XML sitemap. Add valid structured data only when it accurately describes the visible page.
+- Avoid keyword stuffing, repeated boilerplate, hidden content and unsupported claims. Article pages should have useful summaries, relevant images and clear links to related product pages or demo requests.
+
+## Implementation
+
+- First inspect the repository and its existing templates, routes, assets and project instructions. Work with the current stack instead of introducing a new framework.
+- Apply the design consistently across the loan management home page, product/feature pages, pricing, blog and article templates that already exist. Preserve useful information and working navigation.
+- Reuse and adapt existing assets before creating new ones. Keep new assets inside the project and update every page that uses them.
+- Build the website after implementation and fix any build errors. Do not add a separate test suite unless I request one.

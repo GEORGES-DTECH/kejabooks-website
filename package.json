@@ -1,0 +1,17 @@
+{
+  "name": "eleventy-project",
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "chmod +x node_modules/.bin/eleventy",
+    "build": "npx @11ty/eleventy",
+    "start": "npx @11ty/eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1"
+  },
+  "main": ".eleventy.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

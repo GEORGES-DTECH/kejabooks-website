@@ -1,0 +1,6 @@
+---
+layout: base.njk
+---
+<section class="page-hero article-hero"><div class="container"><a class="back-link" href="/blog/">← ALL PROPERTY INSIGHTS</a><div class="eyebrow">{{ category }} <span>·</span> {{ readingTime }}</div><h1>{{ title }}</h1><p>{{ description }}</p><div class="article-byline">KEJABOOKS JOURNAL</div></div></section>
+<article class="article-body"><div class="article-cover"><img src="{{ image }}" alt="{{ imageAlt }}" fetchpriority="high"></div><div class="article-content">{{ content | safe }}<a class="button button-dark" href="/#contact">See how Kejabooks can help <span>↗</span></a></div></article>
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "Article", "headline": title, "description": description, "image": "https://www.kejabooks.com" + image, "datePublished": date, "mainEntityOfPage": "https://www.kejabooks.com" + page.url, "author": { "@type": "Organization", "name": "Kejabooks" }, "publisher": { "@type": "Organization", "name": "Kejabooks" } } | jsonify | safe }}</script>

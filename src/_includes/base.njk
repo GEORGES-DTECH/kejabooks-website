@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title | default('Kejabooks | Property management, made simple') }}</title>
+  <meta name="description" content="{{ description | default('Manage properties, tenants, rent and reports in one simple property management platform built for Kenya.') }}">
+  <meta name="theme-color" content="#e8edf4">
+  <link rel="canonical" href="https://www.kejabooks.com{{ page.url }}">
+  <meta property="og:type" content="{{ ogType | default('website') }}">
+  <meta property="og:site_name" content="Kejabooks">
+  <meta property="og:title" content="{{ title | default('Kejabooks | Property management, made simple') }}">
+  <meta property="og:description" content="{{ description | default('Manage properties, tenants, rent and reports in one simple property management platform built for Kenya.') }}">
+  <meta property="og:url" content="https://www.kejabooks.com{{ page.url }}">
+  <meta property="og:image" content="https://www.kejabooks.com{{ socialImage | default('/mockups/analysis.PNG') }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/bootstrap.min.css">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Kejabooks","url":"https://www.kejabooks.com/","logo":"https://www.kejabooks.com/images/kejabooks-logo.png"},{"@type":"WebSite","name":"Kejabooks","url":"https://www.kejabooks.com/"}]}
+  </script>
+</head>
+<body>
+  {% include "header.njk" %}
+  <main>{{ content | safe }}</main>
+  {% include "footer.njk" %}
+  <script>
+    const toggle=document.querySelector('.menu-toggle');
+    toggle?.addEventListener('click',()=>{const nav=document.querySelector('.main-nav');const open=nav.classList.toggle('is-open');toggle.setAttribute('aria-expanded',open)});
+  </script>
+</body>
+</html>

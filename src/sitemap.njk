@@ -1,0 +1,13 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.kejabooks.com/</loc></url>
+  <url><loc>https://www.kejabooks.com/pricing/</loc></url>
+  <url><loc>https://www.kejabooks.com/blog/</loc></url>
+  {%- for post in collections.post %}
+  <url><loc>https://www.kejabooks.com{{ post.url }}</loc></url>
+  {%- endfor %}
+</urlset>
