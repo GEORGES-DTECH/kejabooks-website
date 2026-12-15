@@ -27,6 +27,7 @@
 * {
   box-sizing: border-box;
 }
+
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 96px;
@@ -191,7 +192,7 @@ img {
 .page-hero h1 em,
 h2 em,
 blockquote em {
-  font-style: italic;
+  font-style: normal;
   color: var(--color-primary);
   font-weight: 600;
 }
@@ -291,7 +292,8 @@ blockquote em {
 .hero-visual img {
   position: relative;
   width: 100%;
-  max-height: 395px;
+  height: 450px;
+  max-height: 460px;
   object-fit: cover;
   object-position: top left;
   border: 1px solid #d9e3f1;
@@ -725,7 +727,8 @@ blockquote em {
 }
 .pricing-hero-image img {
   width: 100%;
-  max-height: 310px;
+  height: 380px;
+  max-height: 390px;
   object-fit: cover;
   object-position: top;
   border: 1px solid #d2deed;
@@ -1082,6 +1085,106 @@ blockquote em {
 .article-content .button span {
   color: #dce9ff;
 }
+/* Takabooks waste collection landing page */
+.taka-hero .hero-grid { grid-template-columns: .88fr 1.12fr; }
+.taka-hero .hero-copy { text-align: left; align-items: flex-start; }
+.taka-hero .hero-copy h1 { font-size: clamp(43px, 4.3vw, 62px); }
+.taka-hero .hero-proof { justify-content: flex-start; }
+.taka-visual { padding: 16px 0 36px 8px; }
+.taka-visual:before { background: linear-gradient(145deg, #dce8fa, #eaf0fa); }
+.taka-visual img { height: 430px; object-fit: cover; object-position: top left; }
+.taka-dashboard { position: relative; z-index: 1; overflow: hidden; padding: 23px 24px 13px; border: 1px solid #e1e8df; border-radius: 14px; background: #fff; box-shadow: 0 24px 55px rgba(34,69,52,.13); color: #33463b; }
+.taka-dash-top, .taka-dash-top > div, .taka-period, .taka-activity-head, .taka-row, .taka-dash-foot, .taka-reminder-foot { display: flex; align-items: center; }
+.taka-dash-top { justify-content: space-between; padding-bottom: 19px; border-bottom: 1px solid #edf0eb; font-size: 14px; }
+.taka-dash-top > div { gap: 9px; }
+.taka-mark { display: inline-grid; width: 29px; height: 29px; place-items: center; border-radius: 9px; background: var(--color-primary); color: white; font-size: 15px; font-weight: 700; }
+.taka-period { gap: 7px; color: #8b978e; font-size: 8px; font-weight: 700; letter-spacing: .7px; }
+.taka-period i, .taka-dash-foot i, .taka-message-brand i, .taka-reminder-foot i { width: 7px; height: 7px; display: inline-block; border-radius: 50%; background: var(--color-primary); }
+.taka-welcome { padding: 21px 0 13px; }
+.taka-welcome > span, .taka-stats > div > span { color: #849087; font-size: 8px; font-weight: 700; letter-spacing: .8px; }
+.taka-welcome h2 { margin: 4px 0 0; color: #233c60; font-size: 20px; letter-spacing: -.5px; }
+.taka-welcome p { margin: 1px 0 0; color: #8b978e; font-size: 11px; }
+.taka-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 9px; }
+.taka-stats > div { min-width: 0; padding: 12px 11px; border: 1px solid #e8ede7; border-radius: 8px; background: #fbfcfa; }
+.taka-stats > div > span { display: block; white-space: nowrap; font-size: 7px; letter-spacing: .4px; }
+.taka-stats > div > b { display: block; margin-top: 5px; color: #1c3150; font-size: 19px; letter-spacing: -.5px; white-space: nowrap; }
+.taka-stats > div:nth-child(2) > b { font-size: 16px; }
+.taka-stats > div > b em { font-size: 9px; font-style: normal; font-weight: 500; }
+.taka-stats small { display: block; color: #96a097; font-size: 9px; }
+.taka-activity-head { justify-content: space-between; padding: 18px 0 9px; color: #435849; font-size: 11px; }
+.taka-activity-head span { color: #568361; font-size: 8px; font-weight: 700; letter-spacing: .3px; }
+.taka-row { gap: 9px; min-height: 45px; border-top: 1px solid #f0f2ee; }
+.taka-avatar { display: grid; width: 27px; height: 27px; flex: 0 0 auto; place-items: center; border-radius: 50%; background: #eaf1e9; color: #52805d; font-size: 8px; font-weight: 700; }
+.taka-avatar.green { background: #e7f2ef; color: #3e8072; }
+.taka-avatar.gold { background: #f5f0e1; color: #9a8143; }
+.taka-customer { display: flex; min-width: 0; flex: 1; flex-direction: column; line-height: 1.35; }
+.taka-customer b { overflow: hidden; color: #3f5045; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.taka-customer small { color: #98a199; font-size: 8px; }
+.taka-amount { color: #46584b; font-size: 9px; white-space: nowrap; }
+.taka-status { padding: 4px 6px; border-radius: 4px; font-size: 7px; font-weight: 700; letter-spacing: .2px; white-space: nowrap; }
+.taka-status.paid { background: #eaf1fc; color: #2f66c7; }
+.taka-status.due { background: #fbf1dd; color: #a67d31; }
+.taka-status.sent { background: #edf1f7; color: #647b9a; }
+.taka-dash-foot { justify-content: space-between; margin-top: 8px; padding-top: 11px; border-top: 1px solid #edf0eb; color: #8e9a90; font-size: 8px; }
+.taka-dash-foot > span:first-child { display: flex; align-items: center; gap: 6px; }
+.taka-dash-foot > span:last-child { color: #9ba69c; font-size: 7px; font-weight: 700; letter-spacing: 1px; }
+.taka-product { background: linear-gradient(135deg, #f4f7fc, #eaf0fa); }
+.taka-product .product-grid h2 em, .taka-audience h2 em { color: #48805a; }
+.taka-reminder-card { align-self: center; padding: 24px; border: 1px solid #e5ece3; border-radius: 13px; background: white; box-shadow: 0 18px 45px rgba(39,76,48,.10); }
+.taka-card-label { display: flex; align-items: center; gap: 10px; padding-bottom: 17px; border-bottom: 1px solid #edf0eb; color: #849087; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+.taka-message-icon { display: grid; width: 32px; height: 32px; place-items: center; border-radius: 9px; background: #eaf1fc; color: var(--color-primary); font-size: 18px; }
+.taka-card-dots { margin-left: auto; color: #9ba69c; letter-spacing: 2px; }
+.taka-message { margin: 20px 0 15px; padding: 19px; border: 1px solid #e6eee5; border-radius: 9px; background: #f8fbf7; }
+.taka-message-brand { display: flex; align-items: center; gap: 7px; color: #52805d; font-size: 9px; font-weight: 700; letter-spacing: .9px; }
+.taka-message p { margin: 12px 0 9px; color: #47584b; font-size: 15px; line-height: 1.75; }
+.taka-message p b { color: #2e704c; }
+.taka-message small { color: #9aa59b; font-size: 10px; }
+.taka-reminder-foot { justify-content: space-between; color: #849087; font-size: 10px; }
+.taka-reminder-foot > span:first-child { display: flex; align-items: center; gap: 6px; color: #52805d; font-weight: 600; }
+.taka-audience { background: #f3f6fa; }
+.taka-audience-art { display: grid; min-height: 320px; place-items: center; border-radius: 12px; background: radial-gradient(ellipse at 20% 20%, #e8f2e8, transparent 50%), linear-gradient(140deg, #e9eef4, #f7f9fb); }
+.taka-route-card { width: min(84%, 410px); padding: 28px; border: 1px solid #e4eae3; border-radius: 12px; background: #fff; box-shadow: 0 18px 40px rgba(36,62,47,.10); }
+.taka-route-kicker { color: #829086; font-size: 9px; font-weight: 700; letter-spacing: 1px; }
+.taka-route-line { display: flex; align-items: center; margin-top: 31px; }
+.taka-route-line > span { display: grid; width: 36px; height: 36px; flex: 0 0 auto; place-items: center; border: 1px solid #cfe1d0; border-radius: 50%; background: #f3f8f2; color: #49815a; font-size: 10px; font-weight: 700; }
+.taka-route-line > i { height: 1px; flex: 1; background: #d8e4d8; }
+.taka-route-labels { display: flex; justify-content: space-between; margin-top: 9px; color: #6c7e70; font-size: 10px; }
+.taka-route-bottom { display: flex; align-items: center; gap: 12px; margin-top: 30px; padding-top: 19px; border-top: 1px solid #edf0eb; color: #758178; font-size: 11px; line-height: 1.55; }
+.taka-route-bottom b { color: #345a3d; }
+@media (max-width: 760px) {
+  .taka-hero .hero-grid { grid-template-columns: 1fr; }
+  .taka-hero .hero-copy { align-items: center; text-align: center; }
+  .taka-hero .hero-copy h1 { font-size: clamp(38px, 9vw, 52px); }
+  .taka-hero .hero-proof { justify-content: center; }
+  .taka-visual { padding: 5px 0 20px; }
+  .taka-visual img { height: 300px; }
+  .taka-dashboard { padding: 16px 13px 10px; }
+  .taka-stats { gap: 5px; }
+  .taka-stats > div { padding: 9px 6px; }
+  .taka-stats > div > b { font-size: 16px; }
+  .taka-stats > div:nth-child(2) > b { font-size: 13px; }
+  .taka-stats small { font-size: 8px; }
+  .taka-status { padding: 3px 4px; font-size: 6px; }
+  .taka-row { gap: 6px; }
+  .taka-customer b { font-size: 9px; }
+  .taka-amount { font-size: 8px; }
+  .taka-reminder-card { padding: 18px; }
+  .taka-message p { font-size: 14px; }
+  .taka-audience-art { min-height: 260px; }
+}
+.taka-image-frame { align-self: center; overflow: hidden; border: 1px solid #d9e3f1; border-radius: 10px; background: #fff; box-shadow: 0 22px 55px rgba(30,62,111,.16); }
+.taka-image-frame img { width: 100%; height: 350px; object-fit: cover; object-position: top left; }
+.taka-audience .taka-image-frame img { height: 350px; object-fit: cover; object-position: top left; }
+.taka-product .product-grid h2 em, .taka-audience h2 em { color: var(--color-primary); }
+.taka-reminder-card { border-color: #d9e3f1; box-shadow: var(--shadow-card); }
+.taka-message-icon { background: var(--color-blue-soft); color: var(--color-primary); }
+.taka-message-brand, .taka-message p b, .taka-reminder-foot > span:first-child { color: var(--color-primary); }
+.taka-message-brand i, .taka-reminder-foot i { background: var(--color-primary); }
+.taka-audience-art { background: radial-gradient(ellipse at 20% 20%, #dce8fa, transparent 50%), linear-gradient(140deg, #e9eef4, #f7f9fb); }
+@media (max-width: 760px) {
+  .taka-visual img { height: 290px; }
+  .taka-image-frame img { height: 260px; }
+}
 @media (max-width: 1050px) {
   .main-nav {
     gap: 20px;
@@ -1180,7 +1283,11 @@ blockquote em {
     left: 40px;
   }
   .hero-visual img {
-    max-height: 280px;
+    height: 320px;
+    max-height: 340px;
+  }
+  .taka-visual img {
+    height: 290px;
   }
   .visual-note {
     right: 0;
@@ -1316,7 +1423,8 @@ blockquote em {
     gap: 26px;
   }
   .pricing-hero-image img {
-    max-height: 270px;
+    height: 300px;
+    max-height: 320px;
   }
   .pricing-section {
     padding: 24px 0 53px;
